@@ -1,0 +1,56 @@
+.items-section {
+  margin-top: 28px;
+}
+
+.status-card {
+  padding: 18px 20px;
+  border-radius: 18px;
+  background: #ffffff;
+  color: #24585c;
+  font-weight: 600;
+  box-shadow: 0 14px 28px rgba(36, 88, 92, 0.08);
+}
+
+.status-card.error {
+  color: #a24816;
+  background: #fff2e8;
+}
+
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+.post-card {
+  padding: 22px;
+  border-radius: 20px;
+  background: linear-gradient(180deg, #ffffff 0%, #fff7ef 100%);
+  border: 1px solid rgba(191, 106, 2, 0.12);
+  box-shadow: 0 18px 40px rgba(72, 49, 30, 0.08);
+}
+
+.post-number {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #e3f3f1;
+  color: #24585c;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+h2 {
+  margin: 0 0 10px;
+  color: #173b45;
+  font-size: 1.05rem;
+  line-height: 1.4;
+  text-transform: capitalize;
+}
+
+p {
+  margin: 0;
+  color: #5a646b;
+  line-height: 1.65;
+}

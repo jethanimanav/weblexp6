@@ -1,0 +1,15 @@
+<section class="items-section">
+  <div class="status-card" *ngIf="loading()">Loading posts...</div>
+
+  <div class="status-card error" *ngIf="!loading() && errorMessage()">
+    {{ errorMessage() }}
+  </div>
+
+  <div class="items-grid" *ngIf="!loading() && !errorMessage()">
+    <article class="post-card" *ngFor="let post of posts()">
+      <span class="post-number">Post {{ post.id }}</span>
+      <h2>{{ post.title }}</h2>
+      <p>{{ post.body }}</p>
+    </article>
+  </div>
+</section>
